@@ -21,7 +21,7 @@
       <h1>Formulário de matrícula</h1>
       <p>Preencha os dados abaixo para matricular seu filho na escola de educação infantil Estrelas do Amanhã.</p>
 
-      <form>
+      <form method="post" enctype="multipart/form-data">
         <fieldset class="child-info">
           <legend>Informações da criança</legend>
           <div class="input-wrapper">
@@ -41,8 +41,14 @@
             </select>
           </div>
           <div class="textarea-wrapper">
-            
+            <label for="medical-info">Informações médicas</label>
+            <textarea id="medical-info" name="medical-info" cols="30" rows="10" placeholder="A criança possui alguma condição médica que a escola deve estar ciente? (Se sim, especifique)"></textarea>
           </div>
+          <div class="droparea-wrapper"></div>
+          <input type="file" name="birth-file" id="birth-file">
+          <img src="assets/icons/cloud-upload.svg" alt="">
+          <p>Clique aqui para <br>
+          selecionar os arquivos </p>
         </fieldset>
       </form>
     </main>
