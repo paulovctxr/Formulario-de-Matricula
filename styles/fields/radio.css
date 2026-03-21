@@ -1,0 +1,56 @@
+label + .radio-wrapper {
+  margin-bottom: 1rem;
+}
+
+.radio-group {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(7.5rem, 1fr));
+  gap: 1rem;
+}
+
+.radio-wrapper {
+  display: block;
+}
+
+.radio-inner {
+  border: 1px solid var(--stroke-default);
+  border-radius: .5rem;
+  display: grid;
+  justify-items: center;
+  gap: .5rem;
+  padding: 2rem .5rem .5rem;
+  position: relative;
+  & input,
+  & input:focus,
+  & input:hover {
+    all: unset;
+    position: absolute;
+    inset: 0;
+  }
+
+  .radio-image {
+    background: url(../../assets/icons/vector.1.svg) no-repeat center;
+    background-size: contain;
+    width: 1.5rem;
+    height: 1.5rem;
+    position: absolute;
+    top: .5rem;
+    left: .5rem;
+  }
+  &:hover, &:focus-within{
+    border: 1px solid var(--stroke-highlight);
+
+    & .radio-image {
+      background: url(../../assets/icons/circle.svg) no-repeat center;
+      
+    }
+
+  }
+  &:has(:checked) {
+    border: 2px solid var(--stroke-highlight);
+    & .radio-image {
+      background: url(../../assets/icons/Vector.svg) no-repeat center;
+    }
+
+  }
+}
