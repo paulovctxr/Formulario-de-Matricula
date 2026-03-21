@@ -1,7 +1,5 @@
 # 🌟 Formulário de Matrícula — Estrelas do Amanhã
 
-![Preview do projeto](picture.png)
-
 Formulário web para matrícula de crianças na escola de educação infantil **Estrelas do Amanhã**. Desenvolvido com HTML e CSS puro, sem dependências externas ou frameworks.
 
 ## 📋 Seções do formulário
