@@ -8,8 +8,23 @@ label + .radio-wrapper {
   gap: 1rem;
 }
 
+.enroll-options .input-wrapper > label {
+  margin-bottom: 1.5rem;
+}
+
 .radio-wrapper {
   display: block;
+}
+
+.enroll-options > .radio-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(7.5rem, 1fr));
+  gap: 1rem;
+}
+
+.enroll-options > label {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
 }
 
 .radio-inner {
