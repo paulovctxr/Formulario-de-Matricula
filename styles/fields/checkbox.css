@@ -1,0 +1,38 @@
+.terms-wrapper {
+  display: flex;
+  margin-top: 3rem;
+  gap: .5rem;
+  align-items: flex-start;
+
+  & strong {
+    font-weight: 500;
+    color: var(--text-highlight);
+  }
+}
+.checkbox-wrapper {
+  position: relative;
+  & [type="checkbox"] {
+    opacity: 0;
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+  }
+  .checkbox-image {
+    flex: 0 0 1.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    background: url(../../assets/icons/ks.svg) no-repeat center;
+    background-size: contain;
+  }
+
+  & [type="checkbox"]:hover + .checkbox-image,
+  & [type="checkbox"]:focus + .checkbox-image,
+  &:focus-within .checkbox-image {
+    background-image: url(../../assets/icons/sla.svg);
+  }
+
+  & [type="checkbox"]:checked + .checkbox-image {
+    background: url("../../assets/icons/V total (1).svg") no-repeat center;
+    background-size: contain;
+  }
+} 
